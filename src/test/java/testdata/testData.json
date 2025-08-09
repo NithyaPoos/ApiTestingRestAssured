@@ -1,0 +1,53 @@
+{
+
+"headers":    { "Content-Type":"application/json"},
+
+"payloads":   {   "login"   :{ "username":"may2025.Nithya@tekarch.com",
+                               "password":"Tekarch2025"
+                             },
+                   "invalidlogin1"  
+                           :{ "username":"may20250000.Nithya@tekarch.com",
+                               "password":"Tekarch2025"
+                             },
+                   "invalidlogin2"  
+                              :{ "username":"may2025.Nithya@tekarch.com",
+                                  "password":"Tekarciiiiih2025"
+                             },
+                  "addUser" :{ 
+                               "accountno":"TA-5000917",
+                               "departmentno":"3",
+                               "salary":"70000",
+                               "pincode":"809153"
+                             },
+               "updateUser" :{
+                               "accountno":"TA-5000917",
+				               "departmentno":"3",
+				               "salary":"90000",
+				                "pincode":"614212",
+				                "userid":"dzBa1QI505Hu86azldIk",
+				                "id":"RP4chwpRclZQ3LjmcPXw"
+				             }  , 
+				  
+		"updatePartialDataofaUser":{
+		                        "accountno":"TA-5000917",
+				               "departmentno":"4",
+				               
+				                "userid":"dzBa1QI505Hu86azldIk",
+				                "id":"RP4chwpRclZQ3LjmcPXw"
+		                             }	,
+		         "deleteData" :{
+		                        "userid":"dzBa1QI505Hu86azldIk",
+				                "id":"RP4chwpRclZQ3LjmcPXw"    
+		                       }                                     
+             
+                               },
+
+"endpoints":  {
+                 "login":"login",
+                 "adddata":"addData",
+                 "getdata":"getData",
+                 "delete":"deleteData",
+                 "logout":""
+              }
+
+}
